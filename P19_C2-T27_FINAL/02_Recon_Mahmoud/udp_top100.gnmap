@@ -1,0 +1,4 @@
+# Nmap 7.99 scan initiated Thu Dec 17 19:07:58 2026 as: /usr/lib/nmap/nmap -sU --top-ports 100 -sV -oA udp_top100 192.168.227.129
+Host: 192.168.227.129 ()	Status: Up
+Host: 192.168.227.129 ()	Ports: 53/open/udp//domain//ISC BIND 9.4.2/, 68/open|filtered/udp//dhcpc///, 69/open|filtered/udp//tftp///, 111/open/udp//rpcbind//2 (RPC #100000)/, 137/open/udp//netbios-ns//Microsoft Windows netbios-ns (workgroup: WORKGROUP)/, 138/open|filtered/udp//netbios-dgm///, 2049/open/udp//nfs//2-4 (RPC #100003)/	Ignored State: closed (93)
+# Nmap done at Thu Dec 17 19:11:36 2026 -- 1 IP address (1 host up) scanned in 218.38 seconds
